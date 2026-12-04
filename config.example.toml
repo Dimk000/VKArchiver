@@ -1,0 +1,27 @@
+# Относительные пути считаются от папки, в которой лежит config.toml.
+# Можно также указывать абсолютные пути ("D:/VK_Media", "/mnt/nas/vk") или "~/...".
+db_path = "state.db"
+cookies_cache_dir = ".cookies_cache"
+default_output_root = "output"
+
+[limits]
+photo_workers = 8
+per_host_concurrency = 2
+doc_sleep_sec = 0.7
+video_sleep_sec = 1.0
+video_min_free_gb = 30.0
+video_max_total_gb = 25.0
+video_max_size_mb = 500
+video_max_height = 1080
+
+[accounts.me]
+vk_id = "111111111"
+cookies = "cookies_me.txt"
+
+[dialogs.222222222]
+html_dir = "~/Downloads/Archive_VK/messages/222222222"
+own_ids = ["111111111", "222222222"]
+# Опционально можно жёстко переопределить любую папку диалога:
+# photos_dir = "D:/CloudSync/VK/photos"
+# docs_dir = "D:/CloudSync/VK/docs"
+# videos_dir = "D:/CloudSync/VK/videos"

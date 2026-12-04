@@ -1,0 +1,73 @@
+# === Личные конфиги и секреты (КРИТИЧНО) ===
+config.toml
+config.toml.bak
+config.*.toml
+!config.example.toml
+*cookies*.txt
+*.cookies
+.cookies_cache/
+.env
+.env.*
+
+# === База данных SQLite (содержит имена чатов, URL и пути) ===
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# === Логи, отладочные дампы и временные файлы ===
+*.log
+debug_*.html
+tmp_*
+failed_urls.txt
+skipped_docs.txt
+retry_photos.txt
+retry_429_failed.txt
+docs_failed*.txt
+docs_non_images.txt
+videos_own_*.txt
+videos_groups.txt
+videos_other_*.txt
+videos_done.txt
+videos_failed*.txt
+videos_external.txt
+videos_oversized.txt
+
+# === Скачанные медиа и распакованные архивы ===
+output/
+downloads/
+archive/
+Archive_VK/
+*.zip
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic
+*.heif
+*.gif
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.ogg
+
+# === Python и виртуальные окружения ===
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# === IDE и ОС ===
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
